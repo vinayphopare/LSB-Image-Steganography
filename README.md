@@ -103,9 +103,4 @@ File Input and Output Operations
 Command-Line Programming
 👨‍💻 Author
 
-Your Name
-
-
-Chemical Engineering Student
-
-⭐ If you find this project interesting, feel free to explore the code and learn how LSB image steganography works.
+Vinay Phopare
