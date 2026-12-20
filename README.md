@@ -1,4 +1,4 @@
-![image](
+![image](https://github.com/vinayphopare/LSB-Image-Steganography/blob/main/banner.jpg.jpeg?raw=true)
 
 
 # 🔐 LSB Image Steganography
