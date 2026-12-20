@@ -13,12 +13,12 @@ This project explores how text data can be hidden inside an image using the Leas
 
 ## ✨ Features
 
-- 🔐 Hide a secret text file inside a BMP image.
-- 🔓 Extract hidden messages from an encoded image.
-- 🖼️ Supports 24-bit BMP image format.
-- 📂 Includes file validation and error handling.
-- ⚡ Uses bit-level operations to embed data.
-- 💻 Simple command-line based execution.
+- Hide a secret text file inside a BMP image.
+- Extract hidden messages from an encoded image.
+- Supports 24-bit BMP image format.
+- Includes file validation and error handling.
+- Uses bit-level operations to embed data.
+- Simple command-line based execution.
 
 ## 🛠️ Technologies Used
 
