@@ -92,7 +92,6 @@ output.txt – Extracted text message.
 🔑 Magic String
 
 The project uses a magic string to identify the encoded data during the decoding process.
-
 text
 #*
 
@@ -106,12 +105,6 @@ Image Steganography
 Data Hiding Techniques
 File Input and Output Operations
 Command-Line Programming
+
 👨‍💻 Author
-
-Your Name
-
 Vinay Phopare
-
-Chemical Engineering Student
-
-⭐ Feel free to explore the source code and learn how image steganography works using C.
