@@ -1,5 +1,3 @@
-# LSB-Image-Steganography
-A C-based implementation of Least Significant Bit (LSB) Image Steganography for hiding and extracting secret messages in 24-bit BMP images.
 🔐 LSB Image Steganography
 
 <p align="center">
@@ -33,9 +31,6 @@ Bit Manipulation
 BMP Image Processing
 Command-Line Interface
 📁 Project Files
-
-The project contains the following source files and sample data:
-
 text
 LSB-Image-Steganography/
 │
@@ -55,42 +50,52 @@ LSB-Image-Steganography/
 
 🚀 Compilation
 
-Use GCC to compile the source files:
+Compile all C source files using GCC:
 
 bash
-gcc main.c encode.c decode.c -o stego
+gcc *.c
 
-▶️ Encoding
 
-Encoding is used to hide a text file inside the original BMP image.
+This generates an executable named a.out.
+
+▶️ Encoding (Hiding a Message)
+
+Use the following command to hide a secret text file inside a BMP image:
 
 bash
-./stego -e beautiful.bmp secret.txt stego.bmp
+./a.out -e beautiful.bmp secret.txt stego.bmp
 
 
 Input:
 
-beautiful.bmp – Original image.
-secret.txt – Message to be hidden.
+beautiful.bmp – Original BMP image.
+secret.txt – Text file containing the secret message.
 
 Output:
 
 stego.bmp – Image containing the hidden message.
-▶️ Decoding
+▶️ Decoding (Retrieving a Message)
 
-Decoding retrieves the hidden message from the encoded image.
+Use the following command to extract the hidden message from the encoded image:
 
 bash
-./stego -d stego.bmp output.txt
+./a.out -d stego.bmp output.txt
 
 
 Input:
 
-stego.bmp – Encoded image.
+stego.bmp – Image containing the hidden message.
 
 Output:
 
-output.txt – Extracted message.
+output.txt – Extracted text message.
+🔑 Magic String
+
+The project uses a magic string to identify the encoded data during the decoding process.
+
+text
+#*
+
 📚 Learning Outcomes
 
 Working on this project helped explore and understand:
@@ -103,4 +108,10 @@ File Input and Output Operations
 Command-Line Programming
 👨‍💻 Author
 
+Your Name
+
 Vinay Phopare
+
+Chemical Engineering Student
+
+⭐ Feel free to explore the source code and learn how image steganography works using C.
